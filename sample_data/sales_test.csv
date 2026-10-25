@@ -1,0 +1,11 @@
+OrderDate,Product,Category,Sales,Profit,Region
+2026-01-05,Laptop,Technology,50000,8000,South
+2026-01-12,Phone,Technology,30000,4000,South
+2026-02-03,Desk,Furniture,15000,2000,North
+2026-02-14,Chair,Furniture,8000,1000,West
+2026-03-02,Table,Furniture,10000,-2000,South
+2026-03-10,Monitor,Technology,20000,3500,East
+2026-03-15,Phone,Technology,32000,4500,South
+2026-03-20,Desk,Furniture,12000,1500,North
+2026-03-20,Desk,Furniture,12000,1500,North
+2026-03-25,Keyboard,Technology,,3000,East
