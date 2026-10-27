@@ -64,6 +64,17 @@ if uploaded_file is not None:
 
         missing_summary.index.name = "Column"
         st.dataframe(missing_summary, use_container_width=True)
+        
+        columns_with_missing = missing_values[missing_values > 0]
+
+        if not columns_with_missing.empty:
+            st.warning(
+                "Some columns contain missing values. "
+                "Review the table above before using this data."
+            )
+        else:
+            st.success("No missing values found in the uploaded data.")
+
 
         st.write(f"Duplicate rows: {check_duplicates(df)}")
 
