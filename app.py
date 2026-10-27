@@ -129,6 +129,14 @@ if uploaded_file is not None:
             ]
 
         st.write(f"Filtered records: {len(filtered_df)}")
+        
+        st.download_button(
+            label="Download filtered data as CSV",
+            data=filtered_df.to_csv(index=False),
+            file_name="filtered_data.csv",
+            mime="text/csv",
+        )
+
 
         # Use filtered data for metrics, insights, and charts
         df = filtered_df
