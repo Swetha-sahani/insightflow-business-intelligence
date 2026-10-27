@@ -165,3 +165,17 @@ These values are calculated from the included sample dataset and are provided as
 **Swetha Sahani**
 
 GitHub: [Swetha-sahani](https://github.com/Swetha-sahani)
+
+## 📸 Application Screenshots
+
+### 1. InsightFlow Dashboard
+![InsightFlow Dashboard](insightflow_dashboard.png)
+
+### 2. Business Metrics and Charts
+![Business Metrics](insightflow_metrics.png)
+
+### 3. Data Quality Checks
+![Data Quality Checks](insightflow_data_quality.png)
+
+### 4. SQL Database Analysis
+![SQL Database Analysis](insightflow_sql_analysis.png)
