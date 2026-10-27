@@ -88,6 +88,52 @@ if uploaded_file is not None:
             mime="text/csv",
         )
 
+        
+        # Interactive data filters
+        st.subheader("Filter Your Data")
+
+        filtered_df = df.copy()
+
+        filter_col1, filter_col2 = st.columns(2)
+
+        if "Category" in filtered_df.columns:
+            categories = sorted(
+                filtered_df["Category"].dropna().unique().tolist(),
+                key=str,
+            )
+
+            selected_categories = filter_col1.multiselect(
+                "Select Categories",
+                options=categories,
+                default=categories,
+            )
+
+            filtered_df = filtered_df[
+                filtered_df["Category"].isin(selected_categories)
+            ]
+
+        if "Region" in filtered_df.columns:
+            regions = sorted(
+                filtered_df["Region"].dropna().unique().tolist(),
+                key=str,
+            )
+
+            selected_regions = filter_col2.multiselect(
+                "Select Regions",
+                options=regions,
+                default=regions,
+            )
+
+            filtered_df = filtered_df[
+                filtered_df["Region"].isin(selected_regions)
+            ]
+
+        st.write(f"Filtered records: {len(filtered_df)}")
+
+        # Use filtered data for metrics, insights, and charts
+        df = filtered_df
+
+
         # Business metrics
         if "Sales" in df.columns and "Profit" in df.columns:
             try:
