@@ -1,0 +1,5 @@
+    COUNT(*) AS TotalOrders,
+    SUM(Sales) AS TotalSales,
+    SUM(Profit) AS TotalProfit,
+    AVG(Sales) AS AverageOrderSales
+FROM sales;</sql><current_tab id="0"/></tab_sql></sqlb_project>
